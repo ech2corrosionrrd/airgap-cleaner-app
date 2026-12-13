@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — AirGap Cleaner</title>
+    <style>
+        :root {
+            --bg: #0b1412;
+            --surface: #12201d;
+            --primary: #4fd8c1;
+            --text: #e6f2ef;
+            --text-secondary: #9ab3ad;
+            --border: #233c36;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 36px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+        }
+        .header h1 {
+            color: var(--primary);
+            margin: 0 0 8px 0;
+            font-size: 2.2rem;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(79, 216, 193, 0.14);
+            color: var(--primary);
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+        h2 {
+            color: #ffffff;
+            font-size: 1.35rem;
+            margin-top: 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            padding-bottom: 8px;
+        }
+        p, li {
+            color: var(--text-secondary);
+        }
+        strong {
+            color: var(--text);
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .lang-switch {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+        .lang-btn {
+            background: var(--surface);
+            color: var(--text);
+            border: 1px solid var(--border);
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            margin: 0 4px;
+        }
+        .lang-btn.active {
+            background: var(--primary);
+            color: #062823;
+            font-weight: 600;
+            border-color: var(--primary);
+        }
+        footer {
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            margin-top: 48px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+        }
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div class="badge">100% Offline • Zero Internet Permission</div>
+        <h1>AirGap Cleaner</h1>
+        <p>Privacy Policy / Політика конфіденційності · Updated December 13, 2026</p>
+    </div>
+
+    <div class="lang-switch">
+        <button id="btn-en" class="lang-btn active" onclick="setLang('en')">English</button>
+        <button id="btn-uk" class="lang-btn" onclick="setLang('uk')">Українська</button>
+    </div>
+
+    <div id="content-en">
+        <div class="card">
+            <h2>1. Zero Data Collection &amp; Zero Internet Permission</h2>
+            <ul>
+                <li><strong>No Internet Permission:</strong> AirGap Cleaner does not declare <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_NETWORK_STATE</code>, or <code>AD_ID</code>. Transitive permissions from libraries are stripped at build time.</li>
+                <li><strong>No Personal Data Collected:</strong> File names, folder paths, thumbnails, cryptographic hashes, and cleanup history stay exclusively on your device.</li>
+                <li><strong>No Ads, Analytics, or Cloud Backups:</strong> Zero tracking SDKs and <code>allowBackup="false"</code> with exclusion rules prevent syncing local hashes to cloud backups.</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h2>2. Local Storage Access &amp; Safe Trash</h2>
+            <ul>
+                <li><strong>Play Edition:</strong> Uses Android <code>MediaStore</code> and Storage Access Framework (<code>SAF</code>) without requesting <code>MANAGE_EXTERNAL_STORAGE</code>.</li>
+                <li><strong>FOSS Edition:</strong> Adds optional <code>MANAGE_EXTERNAL_STORAGE</code> for deep scanning of non-media files and <code>Android/media/</code> directories.</li>
+                <li><strong>System Trash:</strong> By default on Android 11+, deleted media moves to the system Trash (30-day recovery).</li>
+                <li><strong>Local Export:</strong> Exporting an audit report (<code>.json</code>) saves only to the local destination you choose in the system picker.</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h2>3. In-App Purchase (Play Edition)</h2>
+            <p>The optional one-time <strong>AirGap Cleaner Pro</strong> unlock is processed by <strong>Google Play</strong> via local IPC (<code>BillingClient</code>). Payment details are handled by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. AirGap Cleaner caches only the unlocked boolean locally so Pro works offline.</p>
+        </div>
+    </div>
+
+    <div id="content-uk" class="hidden">
+        <div class="card">
+            <h2>1. Жодного збору даних і нуль мережевих дозволів</h2>
+            <ul>
+                <li><strong>Без дозволу на інтернет:</strong> AirGap Cleaner не оголошує <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_NETWORK_STATE</code> та <code>AD_ID</code>. Транзитивні дозволи бібліотек видаляються на етапі збірки.</li>
+                <li><strong>Дані не залишають пристрій:</strong> імена файлів, шляхи до тек, мініатюри, хеші та історія очищень зберігаються виключно на вашому пристрої.</li>
+                <li><strong>Без реклами, трекерів і хмарного бекапу:</strong> нуль аналітики та <code>allowBackup="false"</code> із правилами виключення гарантують відсутність витоків.</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h2>2. Локальний доступ до пам'яті та кошик</h2>
+            <ul>
+                <li><strong>Версія Play:</strong> працює через <code>MediaStore</code> та <code>Storage Access Framework (SAF)</code> без запиту <code>MANAGE_EXTERNAL_STORAGE</code>.</li>
+                <li><strong>Версія FOSS:</strong> додає опціональний <code>MANAGE_EXTERNAL_STORAGE</code> для глибокого сканування немедіа-файлів і каталогів <code>Android/media/</code>.</li>
+                <li><strong>Системний кошик:</strong> на Android 11+ файли за замовчуванням переміщуються до системного кошика з можливістю відновлення 30 днів.</li>
+                <li><strong>Локальний експорт:</strong> експорт аудиторського звіту (<code>.json</code>) записує файл лише у вибране вами локальне місце.</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h2>3. Покупка в застосунку (Google Play)</h2>
+            <p>Необов'язкова разова покупка <strong>AirGap Cleaner Pro</strong> обробляється через <strong>Google Play</strong> (локальний IPC <code>BillingClient</code>) згідно з <a href="https://policies.google.com/privacy?hl=uk">Політикою конфіденційності Google</a>. Застосунок зберігає лише факт активації Pro локально для офлайн-роботи.</p>
+        </div>
+    </div>
+
+    <footer>
+        AirGap Cleaner · Contact via the developer email on the Google Play listing page.
+    </footer>
+</div>
+<script>
+    function setLang(lang) {
+        document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+        document.getElementById('content-uk').classList.toggle('hidden', lang !== 'uk');
+        document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+        document.getElementById('btn-uk').classList.toggle('active', lang === 'uk');
+    }
+</script>
+</body>
+</html>
