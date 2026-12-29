@@ -118,7 +118,7 @@
     <div class="header">
         <div class="badge">100% Offline • Zero Internet Permission</div>
         <h1>AirGap Cleaner</h1>
-        <p>Privacy Policy / Політика конфіденційності · Updated December 13, 2026</p>
+        <p>Privacy Policy / Політика конфіденційності · Updated December 20, 2026</p>
     </div>
 
     <div class="lang-switch">
@@ -138,8 +138,8 @@
         <div class="card">
             <h2>2. Local Storage Access &amp; Safe Trash</h2>
             <ul>
-                <li><strong>Play Edition:</strong> Uses Android <code>MediaStore</code> and Storage Access Framework (<code>SAF</code>) without requesting <code>MANAGE_EXTERNAL_STORAGE</code>.</li>
-                <li><strong>FOSS Edition:</strong> Adds optional <code>MANAGE_EXTERNAL_STORAGE</code> for deep scanning of non-media files and <code>Android/media/</code> directories.</li>
+                <li><strong>Play Edition:</strong> Reads device media via Android <code>MediaStore</code> and user-selected folders via Storage Access Framework (<code>SAF</code>). The Google Play edition never declares <code>MANAGE_EXTERNAL_STORAGE</code>.</li>
+                <li><strong>FOSS Edition:</strong> Optionally supports All Files Access (<code>MANAGE_EXTERNAL_STORAGE</code>)—only if you explicitly grant it—to scan accessible <code>Android/media/</code> messenger folders and user folders (<code>Download</code>, <code>Documents</code>, <code>DCIM</code>, <code>Pictures</code>, <code>Music</code>, <code>Movies</code>).</li>
                 <li><strong>System Trash:</strong> By default on Android 11+, deleted media moves to the system Trash (30-day recovery).</li>
                 <li><strong>Local Export:</strong> Exporting an audit report (<code>.json</code>) saves only to the local destination you choose in the system picker.</li>
             </ul>
@@ -162,8 +162,8 @@
         <div class="card">
             <h2>2. Локальний доступ до пам'яті та кошик</h2>
             <ul>
-                <li><strong>Версія Play:</strong> працює через <code>MediaStore</code> та <code>Storage Access Framework (SAF)</code> без запиту <code>MANAGE_EXTERNAL_STORAGE</code>.</li>
-                <li><strong>Версія FOSS:</strong> додає опціональний <code>MANAGE_EXTERNAL_STORAGE</code> для глибокого сканування немедіа-файлів і каталогів <code>Android/media/</code>.</li>
+                <li><strong>Версія Google Play:</strong> читає медіа через <code>MediaStore</code> та вибрані вами теки через <code>Storage Access Framework (SAF)</code>. Версія для Google Play не оголошує <code>MANAGE_EXTERNAL_STORAGE</code>.</li>
+                <li><strong>FOSS-збірка:</strong> на додачу до <code>MediaStore</code> і <code>SAF</code>, опціонально підтримує доступ до всіх файлів (<code>MANAGE_EXTERNAL_STORAGE</code>) — лише після вашого явного дозволу — для сканування доступних каталогів месенджерів <code>Android/media/</code> та тек користувача (<code>Download</code>, <code>Documents</code>, <code>DCIM</code>, <code>Pictures</code>, <code>Music</code>, <code>Movies</code>).</li>
                 <li><strong>Системний кошик:</strong> на Android 11+ файли за замовчуванням переміщуються до системного кошика з можливістю відновлення 30 днів.</li>
                 <li><strong>Локальний експорт:</strong> експорт аудиторського звіту (<code>.json</code>) записує файл лише у вибране вами локальне місце.</li>
             </ul>

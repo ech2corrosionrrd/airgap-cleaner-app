@@ -1,6 +1,6 @@
 # Privacy Policy for AirGap Cleaner
 
-*Last updated: December 13, 2026*
+*Last updated: December 20, 2026*
 
 ## 1. Introduction
 **AirGap Cleaner** is a 100% offline, privacy-first duplicate finder and messenger media cleaner for Android. All scanning, hashing, perceptual photo comparison, and file cleanup run exclusively on your device.
@@ -12,8 +12,9 @@
 - **No Cloud Backups:** `allowBackup` is disabled and exclusion rules prevent local hash caches and cleanup history from syncing to cloud backups.
 
 ## 3. Local Storage Access & Operations
-- **Media & Folder Access:** Depending on your choice and Android version, AirGap Cleaner reads device media via `MediaStore`, user-selected folders via Storage Access Framework (`SAF`), or—only if you explicitly grant it—All Files Access (`MANAGE_EXTERNAL_STORAGE`) for residual non-media files and `Android/media/` messenger folders.
-- **On-Device Database:** File metadata hashes (`SHA-256`, `dHash`), ignored duplicate groups, excluded folders, and cleanup history stay inside the app's private SQLite/Room database on your device.
+- **Media & Folder Access (Google Play edition):** Reads device media via `MediaStore` and user-selected folders via Storage Access Framework (`SAF`). The Google Play edition never declares `MANAGE_EXTERNAL_STORAGE`.
+- **Media & Folder Access (FOSS edition):** In addition to `MediaStore` and `SAF`, the FOSS edition optionally supports All Files Access (`MANAGE_EXTERNAL_STORAGE`)—only if you explicitly grant it—to scan accessible `Android/media/` messenger folders and user folders (`Download`, `Documents`, `DCIM`, `Pictures`, `Music`, `Movies`).
+- **On-Device Database & Last Scan Snapshot:** File metadata hashes (`SHA-256`, `dHash`), ignored duplicate groups, excluded folders, and cleanup history stay inside the app's private SQLite/Room database, and the latest scan summary (`last_scan_result.bin`) stays in private app storage (`filesDir`)—both excluded from cloud backups and device transfers.
 - **Local Export:** If you export a diagnostic/audit report (`.json`), it is saved only to the local location you pick in the Android system file picker.
 
 ## 4. In-App Purchase (Play Flavor)
